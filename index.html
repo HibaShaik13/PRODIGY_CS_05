@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>NetScope Packet Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🌐 NetScope – Network Packet Analyzer (Simulation)</h1>
+
+<div class="warning">
+⚠ Educational Use Only. This tool simulates packet capture and does NOT intercept real network traffic.
+</div>
+
+<div class="controls">
+    <button onclick="startCapture()">▶ Start Capture</button>
+    <button onclick="stopCapture()">⏹ Stop Capture</button>
+    <button onclick="downloadReport()">📄 Download Report</button>
+</div>
+
+<div class="stats">
+    Total Packets: <span id="packetCount">0</span> |
+    TCP: <span id="tcpCount">0</span> |
+    UDP: <span id="udpCount">0</span> |
+    HTTP: <span id="httpCount">0</span>
+</div>
+
+<table>
+    <thead>
+        <tr>
+            <th>Time</th>
+            <th>Source IP</th>
+            <th>Destination IP</th>
+            <th>Protocol</th>
+            <th>Port</th>
+            <th>Payload</th>
+        </tr>
+    </thead>
+    <tbody id="packetTable"></tbody>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>
